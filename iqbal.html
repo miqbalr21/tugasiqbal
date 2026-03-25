@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muhammad Iqbal — Profil</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Custom cursor elements -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-outline" id="cursorOutline" aria-hidden="true"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar sticky" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#">Muhammad Iqbal</a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="cta">Contact Me</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Parallax background layers -->
+    <div class="parallax-layers" aria-hidden="true">
+      <div class="layer layer-1"></div>
+      <div class="layer layer-2"></div>
+      <div class="layer layer-3"></div>
+    </div>
+
+    <!-- Hero -->
+    <section id="home" class="hero section grid-container">
+      <div class="hero-left reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="hero-title">
+          <span class="name">Muhammad Iqbal</span>
+        </h1>
+        <h2 class="typewriter" aria-live="polite"><span id="typewriterText"></span><span class="cursor">|</span></h2>
+        <p class="lead reveal-sub">Full-Stack Developer • UI/UX Enthusiast • Passionate about performant and beautiful web experiences.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn glow cta">Contact Me</a>
+          <a href="#skills" class="btn ghost">See my skills</a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="card glass">
+          <div class="avatar" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>Hi — I'm Iqbal</h3>
+            <p>Designer & Developer who crafts elegant interfaces and writes clean, maintainable code. Based in Indonesia.</p>
+            <ul class="meta">
+              <li>Location: Indonesia</li>
+              <li>Availability: Open for projects</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section grid-container">
+      <div class="about-inner reveal">
+        <h2>About Me</h2>
+        <p>Saya Muhammad Iqbal, seorang Full-Stack Developer dengan pengalaman membangun aplikasi web modern menggunakan HTML5, CSS3, dan JavaScript murni. Saya menyukai interaksi yang halus, performa yang baik, dan visual yang bersih namun dinamis.</p>
+
+        <div class="about-grid">
+          <div class="about-card glass">
+            <h4>What I do</h4>
+            <p>Membangun antarmuka interaktif, API yang andal, dan pengalaman pengguna yang responsif di berbagai perangkat.</p>
+          </div>
+          <div class="about-card glass">
+            <h4>Approach</h4>
+            <p>Design-first, performance-aware, accessibility-minded. Saya memprioritaskan kode yang dapat dipelihara dan experience yang delightful.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills section grid-container">
+      <div class="skills-inner reveal">
+        <h2>Skills</h2>
+        <p class="sub">Beberapa kemampuan teknis saya yang utama — ditunjukkan dengan progress bar yang mengisi saat Anda menggulir ke bagian ini.</p>
+
+        <div class="skills-grid">
+          <div class="skill-card glass">
+            <h4>HTML &amp; CSS</h4>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progress="95">
+              <div class="progress-bar"><span class="progress-label">0%</span></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass">
+            <h4>JavaScript (Vanilla)</h4>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progress="90">
+              <div class="progress-bar"><span class="progress-label">0%</span></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass">
+            <h4>React & Frameworks</h4>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progress="85">
+              <div class="progress-bar"><span class="progress-label">0%</span></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass">
+            <h4>Design & UX</h4>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progress="80">
+              <div class="progress-bar"><span class="progress-label">0%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section grid-container">
+      <div class="contact-inner reveal">
+        <h2>Contact Me</h2>
+        <p>Ingin berdiskusi atau memulai proyek? Kirim pesan singkat melalui form ini atau klik email.</p>
+
+        <div class="contact-grid">
+          <form class="contact-form glass" id="contactForm" autocomplete="off">
+            <label>
+              <span>Nama</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span>Pesan</span>
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn glow">Send Message</button>
+              <button type="reset" class="btn ghost">Reset</button>
+            </div>
+          </form>
+
+          <div class="contact-info glass">
+            <h4>Say Hello</h4>
+            <p>Email: <a href="mailto:muhammad.iqbal@example.com">muhammad.iqbal@example.com</a></p>
+            <p>Location: Indonesia</p>
+            <div class="socials">
+              <a href="#" aria-label="GitHub">GitHub</a>
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Muhammad Iqbal — Crafted with care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
